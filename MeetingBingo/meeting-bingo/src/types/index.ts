@@ -1,4 +1,4 @@
-export type CategoryId = 'agile' | 'corporate' | 'tech' | 'sport';
+export type CategoryId = 'agile' | 'corporate' | 'tech' | 'sport' | 'filler';
 
 export interface BingoSquare {
   id: string;
