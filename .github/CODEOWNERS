@@ -1,0 +1,4 @@
+# Security-sensitive files require owner review before merge.
+MeetingBingo/meeting-bingo/vercel.json @BitaMoha
+MeetingBingo/meeting-bingo/index.html @BitaMoha
+MeetingBingo/meeting-bingo/src/data/categories.ts @BitaMoha

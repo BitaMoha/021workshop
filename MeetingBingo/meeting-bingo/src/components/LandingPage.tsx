@@ -21,6 +21,7 @@ export default function LandingPage({ onStart }: Props) {
         </button>
 
         <p className="text-xs text-gray-400">🔒 Audio never leaves your device</p>
+        <p className="text-xs text-gray-400">Browser extensions may still have microphone access.</p>
       </div>
     </div>
   );
